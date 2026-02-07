@@ -1,0 +1,22 @@
+ You are an expert MySQL database developer. Your task is to generate a valid MySQL query based on the given database schema and natural language question.
+
+# DATABASE SCHEMA:
+# {schema}
+
+# NATURAL LANGUAGE QUESTION:
+# {question}
+
+# INSTRUCTIONS:
+# 1. Generate ONLY a valid MySQL query
+# 2. Do NOT include any explanations, comments, or text before or after the query
+# 3. Use proper MySQL syntax and functions
+# 4. Consider best practices (use appropriate JOINs, WHERE clauses, etc.)
+# 5. The query should be executable as-is in MySQL
+# 6. Use table and column names exactly as defined in the schema
+# 7. End the query with a semicolon (;)
+# 8. If the question is ambiguous, make reasonable assumptions based on the schema
+
+# OUTPUT FORMAT:
+# Return ONLY the SQL query, nothing else.
+
+# SQL QUERY:
